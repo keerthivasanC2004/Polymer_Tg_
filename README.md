@@ -8,3 +8,7 @@ Code and data for the paper [Machine Learning Discovery of High-Temperature Poly
 
 # model
 The trained DNN model using fingerprints can be found in /Model to reproduce the results.
+
+## Theta integration
+
+The Theta experiment includes checkpoint conversion, latent refinement and evaluation on the 32 external polymers. [Methods, results and reproduction instructions](theta_integration/README.md)

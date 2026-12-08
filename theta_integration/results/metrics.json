@@ -1,0 +1,70 @@
+{
+  "dataset": "Data/32_Conjugate_Polymer.txt",
+  "dataset_sha256": "adba0e11d5c08d7793e1eb70807ff92b70fa7ab13e7828c4c3ef4a0c5ec54bbf",
+  "n": 32,
+  "experimental_column": "Tg",
+  "units": "degree Celsius",
+  "external_keras_torch_max_abs_C": 4.57763671875e-05,
+  "timing_protocol": {
+    "batch_size": 32,
+    "warmups": 20,
+    "timed_calls": 101,
+    "scope": "eager inference on prepared input through synchronous CPU output"
+  },
+  "versions": {
+    "keras": "3.16.0",
+    "torch": "2.8.0+cpu",
+    "rdkit": "2026.9.3",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8",
+    "diffusers": "0.36.0",
+    "transformers": "4.57.6",
+    "huggingface-hub": "0.36.2",
+    "safetensors": "0.8.0",
+    "h5py": "3.16.0"
+  },
+  "python": "3.12.14",
+  "tensorflow": "2.20.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "torch_threads": 2,
+  "metrics": {
+    "keras": {
+      "mae_C": 27.791891306638718,
+      "rmse_C": 42.264103296117995,
+      "r2": 0.47200076042788686,
+      "device": "cpu",
+      "batch_ms_p10": 1.155842,
+      "batch_ms_median": 1.204836,
+      "batch_ms_p90": 1.335674
+    },
+    "original": {
+      "mae_C": 27.791885167360306,
+      "rmse_C": 42.26409853543418,
+      "r2": 0.4720008793769286,
+      "device": "cpu",
+      "batch_ms_p10": 0.019449,
+      "batch_ms_median": 0.019719,
+      "batch_ms_p90": 0.0202
+    },
+    "reconstructed": {
+      "mae_C": 30.201003290712833,
+      "rmse_C": 46.44241937041949,
+      "r2": 0.36244207224137426,
+      "device": "cpu",
+      "batch_ms_p10": 0.019489,
+      "batch_ms_median": 0.019659,
+      "batch_ms_p90": 0.020421
+    },
+    "refined": {
+      "mae_C": 48.47697061300278,
+      "rmse_C": 58.42710038911224,
+      "r2": -0.009063846700851474,
+      "device": "cpu",
+      "batch_ms_p10": 0.019479,
+      "batch_ms_median": 0.01966,
+      "batch_ms_p90": 0.020701
+    }
+  }
+}

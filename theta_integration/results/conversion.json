@@ -1,0 +1,51 @@
+{
+  "source": "Model/DNN_Fingerprint_model",
+  "source_sha256": "1d3d225d816ecceaef9bbb7a298aed5c641d0ae2bba6a36a7e5c7d1aa534d431",
+  "source_keras_version": "2.4.0",
+  "type": "Sequential",
+  "layers": [
+    {
+      "name": "dense_3",
+      "keras_kernel_shape": [
+        124,
+        8
+      ],
+      "bias_shape": [
+        8
+      ],
+      "activation": "relu"
+    },
+    {
+      "name": "dense_4",
+      "keras_kernel_shape": [
+        8,
+        8
+      ],
+      "bias_shape": [
+        8
+      ],
+      "activation": "relu"
+    },
+    {
+      "name": "dense_5",
+      "keras_kernel_shape": [
+        8,
+        1
+      ],
+      "bias_shape": [
+        1
+      ],
+      "activation": "linear"
+    }
+  ],
+  "parameter_count": 1081,
+  "verification": {
+    "reference": "original HDF5 executed in TensorFlow/Keras",
+    "probes": "zero, 124 one-hot and 512 seeded sparse count vectors",
+    "count": 637,
+    "max_abs_difference": 7.62939453125e-05,
+    "mean_abs_difference": 1.30999214889016e-05,
+    "rtol": 1e-06,
+    "atol": 0.0001
+  }
+}

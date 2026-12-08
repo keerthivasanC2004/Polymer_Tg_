@@ -1,0 +1,55 @@
+{
+  "theta": "weightspacelabs/theta-200M",
+  "revision": "0c0c5ffcf657ee1239c92edbdcfc9d912e87f8b5",
+  "model_sha256": "b0cf54a408762e83673edb3308c3c2f752a840911eecf8090d5d78cdd1c12bbc",
+  "lape_sha256": "d453208d87e6c3af8fccb6dd64f352b56fe2f869b4157d0d7373f7914402bb85",
+  "device": "cpu",
+  "device_name": "CPU",
+  "torch": "2.8.0+cpu",
+  "wsl-theta": "1.0.1",
+  "cuda_available": false,
+  "threads": 2,
+  "latent_shape": [
+    1,
+    2048,
+    128
+  ],
+  "valid_tokens": 20,
+  "refinement": {
+    "steps": 10,
+    "learning_rate": 0.05,
+    "relative_squared_error_before_each_step": [
+      0.025915369391441345,
+      0.029924776405096054,
+      0.01678246632218361,
+      0.01352231577038765,
+      0.009022434242069721,
+      0.006236555986106396,
+      0.006941753905266523,
+      0.006800313480198383,
+      0.004702347796410322,
+      0.002960057696327567
+    ]
+  },
+  "supervised": {
+    "status": "skipped",
+    "reason": "No independent experimental training CSV supplied"
+  },
+  "weights": {
+    "reconstructed": {
+      "relative_squared_error": 0.025915369391441345,
+      "weight_rmse": 0.10821874439716339
+    },
+    "refined": {
+      "relative_squared_error": 0.002763207769021392,
+      "weight_rmse": 0.03533707186579704
+    }
+  },
+  "timing": {
+    "load_pipeline_s": 0.10411110899997311,
+    "encode_s": 6.145673079000062,
+    "decode_reconstructed_s": 4.3721543650000285,
+    "refinement_s": 94.3147260510001,
+    "decode_refined_s": 3.68754198299996
+  }
+}
